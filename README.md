@@ -1,4 +1,4 @@
-# Cyber_Labs - Présentation
+# Cyber_Labs
 
 ## À propos du projet
 
